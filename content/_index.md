@@ -13,5 +13,5 @@ Une association qui accompagne des enfants et des jeunes au Togo avec un engage
 Derrière chaque action se cache une histoire, un visage et un avenir à découvrir.
 {.home-hero-curiosity}
 
-[À la rencontre des Enfants-Kara](/accueil/)
+[À la rencontre des actions d'Enfants-Kara](/accueil/)
 {.home-hero-button}

@@ -15,22 +15,19 @@ description: Création d'un Verger
 Au mois d'avril 2004, après la création de l'ONG Enfants-Kara Togo, l'association fait l'acquisition d'un terrain situé à une dizaine de kilomètres du foyer Caredo. Par la suite ce terrain sera appelé "verger".
 
 - <figure class="gallery-item">
-   <img src="images/20261101111644.jpg" alt="Terrain qui deviendra un verger" title="Terrain qui deviendra un verger">
-   <figcaption>Terrain qui deviendra un verger</figcaption>
-
- </figure>
-
-- <figure class="gallery-item">
-   <img src="images/20261101111744.jpg" alt="Les premiers arbres plantés dans leurs protections" title="Les premiers arbres plantés dans leurs protections">
-   <figcaption>Les premiers arbres plantés dans leurs protections</figcaption>
-
- </figure>
+    <img src="images/20261101111644.jpg" alt="Terrain qui deviendra un verger" title="Terrain qui deviendra un verger">
+    <figcaption>Terrain qui deviendra un verger</figcaption>
+  </figure>
 
 - <figure class="gallery-item">
-   <img src="images/20261101111453.png" alt="Gros plan sur la protection de la plante" title="Gros plan sur la protection de la plante">
-   <figcaption>Gros plan sur la protection de la plante</figcaption>
+    <img src="images/20261101111744.jpg" alt="Les premiers arbres plantés dans leurs protections" title="Les premiers arbres plantés dans leurs protections">
+    <figcaption>Les premiers arbres plantés dans leurs protections</figcaption>
+  </figure>
 
- </figure>
+- <figure class="gallery-item">
+    <img src="images/20261101111453.png" alt="Gros plan sur la protection de la plante" title="Gros plan sur la protection de la plante">
+    <figcaption>Gros plan sur la protection de la plante</figcaption>
+  </figure>
 
 ## Plan de l'ancien terrain (depuis nommé verger)
 
@@ -43,11 +40,11 @@ C’est un immense terrain de 7 hectares, 32 ares et 59 centiares, ce qui fait 7
 
 Aujourd’hui, on trouve sur ce terrain du maïs, du sorgho, des arachides, qui occupent environ 200-300 m². Au moment de l'achat, il y a quelques arbres : 5 nérés, 6 karités et 2 manguiers.
 
-· Le néré est connu sous le nom de Parkia biglobosa. Il est également connu sous le nom de "néré africain" ou "dawadawa" dans certaines régions d'Afrique de l'Ouest. C'est un arbre tropical largement répandu en Afrique subsaharienne, apprécié pour ses fruits comestibles, ses graines riches en protéines et ses diverses utilisations dans l'alimentation et la médecine traditionnelle africaine. Après transformation de ses graines, il est utilisé comme arôme d’assaisonnement des repas.
+· Le néré est connu sous le nom de Parkia biglobosa. Il est également connu sous le nom de "néré africain" ou "dawadawa" dans certaines régions d'Afrique de l'Ouest. C'est un arbre tropical largement répandu en Afrique subsaharienne, apprécié pour ses fruits comestibles, ses graines riches en protéines et ses diverses utilisations dans l'alimentation et la médecine traditionnelle africaine. Ses graines transformées servent d'assaisonnement.
 
-· Le karité est connu sous le nom de Vitellaria paradoxa. L'arbre à karité est précieux pour ses fruits, dont les graines produisent du beurre de karité, largement utilisé dans l'industrie cosmétique et alimentaire. Le fruit de l'arbre à karité ressemble à une petite prune verte. À l'intérieur du fruit, il y a une noix qui contient les graines riches en matières grasses. Ces graines sont utilisées pour produire du beurre de karité. On le trouve dans une variété de produits cosmétiques, tels que les crèmes hydratantes, les baumes à lèvres et les lotions pour le corps en raison de ses propriétés hydratantes et émollientes. L’arbre a aussi des utilisations traditionnelles étendues. Différentes parties de l'arbre sont utilisées à des fins médicinales, alimentaires et matérielles.
+· Le karité (Vitellaria paradoxa) est précieux pour ses fruits, dont les graines produisent du beurre de karité, largement utilisé dans l'industrie cosmétique et alimentaire. Le fruit de l'arbre à karité ressemble à une petite prune verte. À l'intérieur du fruit, il y a une noix qui contient les graines riches en matières grasses. Ces graines sont utilisées pour produire du beurre de karité. On le trouve dans une variété de produits cosmétiques, tels que les crèmes hydratantes, les baumes à lèvres et les lotions pour le corps en raison de ses propriétés hydratantes et émollientes. L’arbre a aussi des utilisations traditionnelles étendues. Différentes parties de l'arbre sont utilisées à des fins médicinales, alimentaires et matérielles.
 
-· Le manguier est connu sous le nom de Mongifera indica. C’est un arbre fruitier dont les mangues sont largement consommées fraîches, mais elles peuvent également être transformées en jus, en purée, en confitures, en chutneys et même en desserts. En plus de ses fruits délicieux, le bois du manguier est également utilisé dans la fabrication de meubles et d'objets artisanaux.
+· Le manguier est connu sous le nom de Mongifera indica. C’est un arbre fruitier dont les mangues sont largement consommées fraîches, mais elles peuvent également être transformées en jus, en purée, en confitures, en chutneys, etc. En plus de ses fruits délicieux, le bois du manguier est également utilisé dans la fabrication de meubles et d'objets artisanaux.
 
 Ce terrain n’est pas équipé. Il n’y a pas d’eau, ni électricité. Il y a une rivière assez éloignée du terrain. Le manque d’eau est un problème pour la culture. Il n’y a pas de « route » d’accès, uniquement une piste. Actuellement, des bidons sont remplis d’eau et acheminés manuellement.
 

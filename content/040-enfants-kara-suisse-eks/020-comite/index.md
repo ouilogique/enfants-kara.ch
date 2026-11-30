@@ -25,5 +25,4 @@ Il est constitué comme suit :
 |                                          | Anouche        | ZELLER    |
 | Vérificateur des comptes                 | Bertrand       | MONNOT    |
 | Autres membres du comité                 | Denis          | POISAT    |
-|                                          | Anne-Françoise | ZELLER    |
 

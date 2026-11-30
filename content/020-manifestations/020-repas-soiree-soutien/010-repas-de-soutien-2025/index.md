@@ -13,8 +13,10 @@ description: Repas de soutien 2025 d'Enfants-Kara au Refuge des Bas-Monts à Bel
 
 Cette journée s'est déroulée au refuge des Bas-Monts se trouvant sur la commune de Belmont s/Lausanne.
 
-![](images/IMG_2737.jpg)
-Vue sur le refuge des Bas Monts
+<figure class="gallery-item">
+  <img src="images/IMG_2737.jpg" alt="Vue sur le refuge des Bas Monts" title="Vue sur le refuge des Bas Monts">
+  <figcaption>Vue sur le refuge des Bas Monts</figcaption>
+</figure>
 
 Le repas a commencé vers 11h par un apéritif, suivi du repas préparé par une équipe de cuisiniers africains qui nous ont concocté un magnifique repas africain.
 Des musiciens africains ont été conviés pour nous faire passer un agréable repas en musique.
@@ -62,8 +64,15 @@ Tapez Escape pour revenir au format initial.
 
 ### Musiciens qui ont animés la journée
 
-- ![](images/2025-10-05_at_20.35.06_1.jpeg)
-- ![](images/20261025012205.jpg)
+- <figure class="gallery-item">
+    <img src="images/2025-10-05_at_20.35.06_1.jpeg" alt="Musiciens" title="Musiciens">
+    <figcaption>Musiciens</figcaption>
+  </figure>
+
+- <figure class="gallery-item">
+    <img src="images/20261025012205.jpg" alt="Musiciens" title="Musiciens">
+    <figcaption>Musiciens</figcaption>
+  </figure>
 
 ### Discours et présentation de l'association
 
@@ -79,7 +88,22 @@ Tapez Escape pour revenir au format initial.
 
 ### Vues sur les convives
 
-- ![](images/20261025012939.jpg)
-- ![](images/20261025013101.jpg)
-- ![](images/20261025013203.jpg)
-- ![](images/20261025013258.jpg)
+- <figure class="gallery-item">
+    <img src="images/20261025012939.jpg" alt="Convives" title="Convives">
+    <figcaption>Convives</figcaption>
+  </figure>
+
+- <figure class="gallery-item">
+    <img src="images/20261025013101.jpg" alt="Convives" title="Convives">
+    <figcaption>Convives</figcaption>
+  </figure>
+
+- <figure class="gallery-item">
+    <img src="images/20261025013203.jpg" alt="Convives" title="Convives">
+    <figcaption>Convives</figcaption>
+  </figure>
+
+- <figure class="gallery-item">
+    <img src="images/20261025013258.jpg" alt="Convives" title="Convives">
+    <figcaption>Convives</figcaption>
+  </figure>

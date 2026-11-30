@@ -29,6 +29,6 @@ Le Foyer de l'Espérance et son Centre de formation se trouvent dans le village 
   </figure>
 
 - <figure class="gallery-item">
-    <img src="images/i8f3dfc40bcd348be-8e001f41f2.jpg" alt="Devant le garage pour véhicule et pour motos, photo regroupant les personnes assemblées pour cette rencontre. Le bâtiment à gauche est utilisé par les apprentis forgeron et maçon." title="Devant le garage pour véhicule et pour motos, photo regroupant les personnes assemblées pour cette rencontre. Le bâtiment à gauche est utilisé par les apprentis forgeron et maçon.">
-    <figcaption>Devant le garage pour véhicule et pour motos, photo regroupant les personnes assemblées pour cette rencontre. Le bâtiment à gauche est utilisé par les apprentis forgeron et maçon.</figcaption>
+    <img src="images/i8f3dfc40bcd348be-8e001f41f2.jpg" alt="Devant le garage pour véhicules et pour motos, photo regroupant les personnes assemblées pour cette rencontre. Le bâtiment à gauche est utilisé par les apprentis forgerons et maçons." title="Devant le garage pour véhicules et pour motos, photo regroupant les personnes assemblées pour cette rencontre. Le bâtiment à gauche est utilisé par les apprentis forgerons et maçons.">
+    <figcaption>Devant le garage pour véhicules et pour motos, photo regroupant les personnes assemblées pour cette rencontre. Le bâtiment à gauche est utilisé par les apprentis forgerons et maçons.</figcaption>
   </figure>
