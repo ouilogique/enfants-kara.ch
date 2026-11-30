@@ -74,8 +74,8 @@ Les travaux se sont achevés en mai 2016 et le bâtiment a été inauguré en ju
   </figure>
 
 - <figure class="gallery-item">
-    <img src="images/ic3878b50574a69b3-2bbf92452b.jpg" alt="Accueil autour d’un poteau" title="Accueil autour d’un poteau">
-    <figcaption>Accueil autour d’un poteau</figcaption>
+    <img src="images/ic3878b50574a69b3-2bbf92452b.jpg" alt="Coupe du ruban inaugural" title="Coupe du ruban inaugural">
+    <figcaption>Coupe du ruban inaugural</figcaption>
   </figure>
 
 - <figure class="gallery-item">
