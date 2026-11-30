@@ -35,7 +35,10 @@ Plus de statistiques : [Statistiques mondiales, fiche Suisse](https://www.statis
 
 Site officiel : [Confédération Suisse](https://www.admin.ch)
 
-![Les Dents du Midi](images/20261025162251.png)
+<figure class="gallery-item">
+  <img src="images/20261025162251.png" alt="Les Dents du Midi" title="Les Dents du Midi">
+  <figcaption>Les Dents du Midi</figcaption>
+</figure>
 
 Crédit : image issue de [Wikipédia, « Suisse »](https://fr.wikipedia.org/wiki/Suisse), modifiée par Enfants-Kara.
 

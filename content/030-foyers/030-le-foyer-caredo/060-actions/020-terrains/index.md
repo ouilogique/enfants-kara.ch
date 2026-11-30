@@ -19,7 +19,10 @@ Enfants-Kara a également acquis deux terrains.
 
 Au mois d'avril 2004, après la création de l'ONG Enfants-Kara Togo, l'association fait l'acquisition d'un terrain situé à une dizaine de kilomètres du foyer Caredo.
 
-![Début plantation des arbres](images/IMG_2422.jpg)
+<figure class="gallery-item">
+  <img src="images/IMG_2422.jpg" alt="Début plantation des arbres" title="Début plantation des arbres">
+  <figcaption>Début plantation des arbres</figcaption>
+</figure>
 
 Ce terrain est très caillouteux, peu propice à la culture. On va planter des arbres fruitiers comme complément alimentaire pour les enfants du foyer Caredo.
 Par la suite ce terrain sera appelé "verger".
@@ -29,7 +32,10 @@ Pour plus d'information sur ce projet aller sur [projet verger](/projets-en-cour
 
 En 2025, Claude et Rose Balmer achètent un terrain à Yaloumbè afin d’en faire don à Enfants-Kara Togo. Ce terrain sera consacré au maraîchage et à la fabrication de savon. Des locaux y seront aménagés pour héberger M. Kpéléé et sa famille, entreposer les outils et stocker les récoltes avant leurs ventes.
 
-![Future savonnerie](images/IMG_2264.jpg)
+<figure class="gallery-item">
+  <img src="images/IMG_2264.jpg" alt="Future savonnerie" title="Future savonnerie">
+  <figcaption>Future savonnerie</figcaption>
+</figure>
 
 Par la suite, le projet est complété par la construction d’une savonnerie.
 

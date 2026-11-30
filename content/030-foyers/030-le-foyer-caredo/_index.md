@@ -31,7 +31,10 @@ Blitta est une petite ville située au centre du Togo sur la Nationale N1.
 Blitta se trouve à environ 17 [km] de Tigbada et à 9 [km] de Sotouboua.
 Blitta est une ville d’environ 55’000 habitants et Sotouboua une ville de 22’000 habitants.
 
-![Situation géographique de Blitta](images/20261117155859.png)
+<figure class="gallery-item">
+  <img src="images/20261117155859.png" alt="Situation géographique de Blitta" title="Situation géographique de Blitta">
+  <figcaption>Situation géographique de Blitta</figcaption>
+</figure>
 source : © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
 
 La flèche rouge donne sa position approximative dans le Togo.
@@ -40,7 +43,10 @@ La flèche rouge donne sa position approximative dans le Togo.
 
 Le centre se trouve vers la flèche rouge (coordonnées <8.349257116478647, 1.0148611578112268>).
 
-![Plan de ville](images/20261117155339.png)
+<figure class="gallery-item">
+  <img src="images/20261117155339.png" alt="Plan de ville" title="Plan de ville">
+  <figcaption>Plan de ville</figcaption>
+</figure>
 source : © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
 
 La nationale N1 se trouve vers le coin bas à gauche.

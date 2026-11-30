@@ -37,7 +37,10 @@ Au Centre socioculturel de Pôle Sud, avenue Jean-Jacques Mercier 3, Lausanne.
 
 La flèche rouge ci-dessous pointe ce centre.
 
-![Position de Pôle Sud](images/20261117152704.png)
+<figure class="gallery-item">
+  <img src="images/20261117152704.png" alt="Position de Pôle Sud" title="Position de Pôle Sud">
+  <figcaption>Position de Pôle Sud</figcaption>
+</figure>
 
 source : © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
 

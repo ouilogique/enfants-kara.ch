@@ -83,8 +83,8 @@ Au mois de mai 2024 s'est déroulé la cérémonie de remise des kits d'outillag
   </figure>
 
 - <figure class="gallery-item">
-    <img src="images/IMG-20240525-WA0002.jpg" alt="Quelques apprentis entouré de représentants EKT" title="Quelques apprentis entouré de représentants EKT">
-    <figcaption>Quelques apprentis entouré de représentants EKT</figcaption>
+    <img src="images/IMG-20240525-WA0002.jpg" alt="Quelques apprentis entourés de représentants EKT" title="Quelques apprentis entourés de représentants EKT">
+    <figcaption>Quelques apprentis entourés de représentants EKT</figcaption>
   </figure>
 
 - <figure class="gallery-item">

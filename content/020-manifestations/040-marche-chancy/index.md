@@ -6,7 +6,7 @@ linkTitle: Festival country de Chancy
 draft: false
 aliases:
   - /manifestations/marche-chancy/index.html
-description: Au mois de juillet se tient à Chancy (Genève) un festival contry
+description: Au mois de juillet se tient à Chancy (Genève) un festival country et EK y tient un stand
 ---
 
 Chaque année, la commune de Chancy, dans le canton de Genève, s'anime au rythme d'un festival country vibrant, où la convivialité et la passion de la musique américaine sont à l'honneur.

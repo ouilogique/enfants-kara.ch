@@ -6,7 +6,7 @@ linkTitle: Marché de Mai
 draft: false
 aliases:
   - /manifestations/marche-mai/_index.html
-description: Au mois de mai se tient le marché annuel du Mont-sur-Lausanne
+description: Au mois de mai se tient le marché annuel du Mont-sur-Lausanne où EK tient un stand attractif
 ---
 
 Chaque année, la commune du Mont-sur-Lausanne organise une fête villageoise où artisans et associations locales se réunissent pour présenter leurs créations et leurs activités aux habitants. Cette journée de partage et de découverte attire chaque année un grand nombre de riverains, renforçant ainsi les liens et la convivialité au sein de la communauté.

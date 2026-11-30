@@ -38,8 +38,8 @@ En 2026, Claude et Rose ont pu à nouveau se rendre deux fois au Togo, en févri
   </figure>
 
 - <figure class="gallery-item">
-    <img src="images/DSCF0134.jpg" alt="Achat de garry" title="Achat de garry">
-    <figcaption>Achat de garry</figcaption>
+    <img src="images/DSCF0134.jpg" alt="Achat de gari" title="Achat de gari">
+    <figcaption>Achat de gari</figcaption>
   </figure>
 
 - <figure class="gallery-item">
@@ -129,10 +129,9 @@ A chaque Pâques, Enfants-Kara envoie 500 Frs pour fêter l'évènement. Sur les
   </figure>
 
 - <figure class="gallery-item">
-    <img src="images/2025-04-21_01.20.36.jpeg" alt="Repas de Pâques" title="Repas de Pâques">
+    <img src="images/2025-04-21_01.20.41_1.jpeg" alt="Repas de Pâques" title="Repas de Pâques">
     <figcaption>Repas de Pâques</figcaption>
   </figure>
-
 ### Novembre
 
 C'est la deuxième fois que Rose et Claude retournent au Togo. Ils apportent des habits de Suisse, des vivres et pour faire plaisir aux enfants, quelques "sucreries" (sodas).
@@ -243,23 +242,69 @@ Cette année la famille Merlini s'est jointe aux Balmer (Claude et Rose) pour vi
 
 ## Foyer Ste-Marguerite (juillet 2018) {.emoji-sphere}
 
-- ![](images/20261028120648.jpg)
-- ![](images/20261028120829.jpg)
-- ![](images/20261028120943.jpg)
-- ![](images/20261028121016.jpg)
-- ![](images/20261028121118.jpg)
-- ![](images/20261028121309.jpg)
+- <figure class="gallery-item">
+    <img src="images/20261028120648.jpg" alt="Panneau signalisation ODPE" title="Panneau signalisation ODPE">
+    <figcaption>Panneau signalisation ODPE</figcaption>
+  </figure>
+
+- <figure class="gallery-item">
+    <img src="images/20261028120829.jpg" alt="Préparation réunion" title="Préparation réunion">
+    <figcaption>Préparation réunion</figcaption>
+  </figure>
+
+- <figure class="gallery-item">
+    <img src="images/20261028120943.jpg" alt="Examen des habits" title="Examen des habits">
+    <figcaption>Examen des habits</figcaption>
+  </figure>
+
+- <figure class="gallery-item">
+    <img src="images/20261028121016.jpg" alt="Décharge des vivres achetés" title="Décharge des vivres achetés">
+    <figcaption>Décharge des vivres achetés</figcaption>
+  </figure>
+
+- <figure class="gallery-item">
+    <img src="images/20261028121118.jpg" alt="Vivres achetés" title="Vivres achetés">
+    <figcaption>Vivres achetés</figcaption>
+  </figure>
+
+- <figure class="gallery-item">
+    <img src="images/20261028121309.jpg" alt="Distribution" title="Distribution">
+    <figcaption>Distribution</figcaption>
+  </figure>
 
 ---
 
 ## Foyer Ste-Marguerite (juillet 2017) {.emoji-sphere}
 
-- ![](images/4803648.jpg)
-- ![](images/4822784.jpg)
-- ![](images/20261028120133.jpg)
-- ![](images/20261028120207.jpg)
-- ![](images/20261028120242.jpg)
-- ![](images/20261028120310.jpg)
+- <figure class="gallery-item">
+    <img src="images/4803648.jpg" alt="Photo de famille" title="Photo de famille">
+    <figcaption>Photo de famille</figcaption>
+  </figure>
+
+- <figure class="gallery-item">
+    <img src="images/4822784.jpg" alt="Quelques vivres" title="Quelques vivres">
+    <figcaption>Quelques vivres</figcaption>
+  </figure>
+
+- <figure class="gallery-item">
+    <img src="images/20261028120133.jpg" alt="Partie de foot" title="Partie de foot">
+    <figcaption>Partie de foot</figcaption>
+  </figure>
+
+- <figure class="gallery-item">
+    <img src="images/20261028120207.jpg" alt="Equipe de football" title="Equipe de football">
+    <figcaption>Equipe de football</figcaption>
+  </figure>
+
+- <figure class="gallery-item">
+    <img src="images/20261028120242.jpg" alt="Discussion animée" title="Discussion animée">
+    <figcaption>Discussion animée</figcaption>
+  </figure>
+
+- <figure class="gallery-item">
+    <img src="images/20261028120310.jpg" alt="Discussion avec les enfants" title="Discussion avec les enfants">
+    <figcaption>Discussion avec les enfants</figcaption>
+  </figure>
 
 ---
 
