@@ -237,33 +237,33 @@ Sur la photo de droite, ce n'est pas un tableau mais un miroir qui a été remis
   </figure>
 
 - <figure class="gallery-item">
-    <img src="images/i13a41ee03c2a667c-2015386959.jpg" alt="Remise d’un kit à une diplômée" title="Remise d’un kit à une diplômée">
-    <figcaption>Remise d’un kit à une diplômée</figcaption>
+    <img src="images/i13a41ee03c2a667c-2015386959.jpg" alt="Remise d’un kit à un diplômé" title="Remise d’un kit à un diplômé">
+    <figcaption>Remise d’un kit à un diplômé</figcaption>
   </figure>
 
 - <figure class="gallery-item">
-    <img src="images/ia5f303bccafd8c10-ee849c9fea.jpg" alt="Outils de mécanique au sol" title="Outils de mécanique au sol">
-    <figcaption>Outils de mécanique au sol</figcaption>
+    <img src="images/ia5f303bccafd8c10-ee849c9fea.jpg" alt="Kits d'outillages au sol" title="Kits d'outillages au sol">
+    <figcaption>Kits d'outillages au sol</figcaption>
   </figure>
 
 - <figure class="gallery-item">
-    <img src="images/i87694c6513e3bc9c-03343b5703.jpg" alt="Kits alignés sur des tables" title="Kits alignés sur des tables">
-    <figcaption>Kits alignés sur des tables</figcaption>
+    <img src="images/i87694c6513e3bc9c-03343b5703.jpg" alt="Kit pour maçons" title="Kit pour maçons">
+    <figcaption>Kit pour maçons</figcaption>
   </figure>
 
 - <figure class="gallery-item">
-    <img src="images/icc93311b5145c639-d2e983dbda.jpg" alt="Matériel et miroirs de coiffure" title="Matériel et miroirs de coiffure">
-    <figcaption>Matériel et miroirs de coiffure</figcaption>
+    <img src="images/icc93311b5145c639-d2e983dbda.jpg" alt="Kit pour soudeurs" title="Kit pour soudeurs">
+    <figcaption>Kit pour soudeurs</figcaption>
   </figure>
 
 - <figure class="gallery-item">
-    <img src="images/i2ed919eaed584c34-c52d7c3bd6.jpg" alt="Brouettes et poubelles offertes" title="Brouettes et poubelles offertes">
-    <figcaption>Brouettes et poubelles offertes</figcaption>
+    <img src="images/i2ed919eaed584c34-c52d7c3bd6.jpg" alt="Kit pour coiffeuses" title="Kit pour coiffeuses">
+    <figcaption>Kit pour coiffeuses</figcaption>
   </figure>
 
 - <figure class="gallery-item">
-    <img src="images/i9f062e61d2be7aef-d9c8b21f44.jpg" alt="Kits professionnels dans la cour" title="Kits professionnels dans la cour">
-    <figcaption>Kits professionnels dans la cour</figcaption>
+    <img src="images/i9f062e61d2be7aef-d9c8b21f44.jpg" alt="Kits professionnels alignés dans la cour" title="Kits professionnels alignés dans la cour">
+    <figcaption>Kits professionnels alignés dans la cour</figcaption>
   </figure>
 
 ---
@@ -278,13 +278,13 @@ Sur la photo de droite, ce n'est pas un tableau mais un miroir qui a été remis
   </figure>
 
 - <figure class="gallery-item">
-    <img src="images/ie26869cf349545c2-19b6d0fc1b.jpg" alt="Remise d’un diplôme" title="Remise d’un diplôme">
-    <figcaption>Remise d’un diplôme</figcaption>
+    <img src="images/ie26869cf349545c2-19b6d0fc1b.jpg" alt="Signature du contrat d'apprentissage" title="Signature du contrat d'apprentissage">
+    <figcaption>Signature du contrat d'apprentissage</figcaption>
   </figure>
 
 - <figure class="gallery-item">
-    <img src="images/i164d531b6e705f5d-da945657ac.jpg" alt="Kits professionnels alignés" title="Kits professionnels alignés">
-    <figcaption>Kits professionnels alignés</figcaption>
+    <img src="images/i164d531b6e705f5d-da945657ac.jpg" alt="Remise d'un kits professionnels" title="Remise d'un kits professionnels">
+    <figcaption>Remise d'un kits professionnels</figcaption>
   </figure>
 
 - <figure class="gallery-item">
@@ -293,13 +293,13 @@ Sur la photo de droite, ce n'est pas un tableau mais un miroir qui a été remis
   </figure>
 
 - <figure class="gallery-item">
-    <img src="images/i28a7d664fc36e977-2e66ba3333.jpg" alt="Outils et matériel au sol" title="Outils et matériel au sol">
-    <figcaption>Outils et matériel au sol</figcaption>
+    <img src="images/i28a7d664fc36e977-2e66ba3333.jpg" alt="Machine à coudre" title="Machine à coudre">
+    <figcaption>Machine à coudre</figcaption>
   </figure>
 
 - <figure class="gallery-item">
-    <img src="images/i780bda2fe5c91542-ff7a0a7fdb.jpg" alt="Remise de mobilier" title="Remise de mobilier">
-    <figcaption>Remise de mobilier</figcaption>
+    <img src="images/i780bda2fe5c91542-ff7a0a7fdb.jpg" alt="Expositions des kits à distribuer" title="Exposition des kits à distribuer">
+    <figcaption>Exposition des kits à distribuer</figcaption>
   </figure>
 
 ---
@@ -414,7 +414,11 @@ A l'occasion de leur séjour au Togo, Rose Balmer, présidente et son mari Claud
 
 ## Diplômes 2017 {.emoji-sphere}
 
-[Télécharger la vidéo de la cérémonie (WMV, 46 Mo)](images/ClipEK.wmv)
+<video controls preload="metadata" playsinline style="max-width:100%">
+  <source src="images/ClipEK.mp4" type="video/mp4">
+  Votre navigateur ne peut pas lire cette vidéo.
+  <a href="images/ClipEK.mp4">Télécharger le fichier</a>.
+</video>
 
 - <figure class="gallery-item">
     <img src="images/6366336.jpg" alt="Réception de la présidente d'EKS par le préfet de Sotouboua" title="Réception de la présidente d'EKS par le préfet de Sotouboua">
