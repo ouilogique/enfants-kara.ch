@@ -2,7 +2,16 @@
 {{- if hasPrefix $dest "/" -}}
   {{- $dest = strings.TrimPrefix "/" $dest | relURL -}}
 {{- end -}}
+{{- $external := strings.HasPrefix $dest "http" -}}
+{{- $rel := slice -}}
+{{- if $external -}}
+  {{- $rel = slice "noopener" "noreferrer" -}}
+{{- end -}}
+{{- if in (site.Params.brokenLinks | default (slice)) .Destination -}}
+  {{- $rel = $rel | append "nofollow" -}}
+{{- end -}}
 <a href="{{ $dest }}"
   {{- with .Title }} title="{{ . }}"{{ end -}}
-  {{- if strings.HasPrefix $dest "http" }} target="_blank" rel="noopener noreferrer"{{ end -}}
+  {{- if $external }} target="_blank"{{ end -}}
+  {{- with $rel }} rel="{{ delimit . " " }}"{{ end -}}
 >{{ .Text }}</a>

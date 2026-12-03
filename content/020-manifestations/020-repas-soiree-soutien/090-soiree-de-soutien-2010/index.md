@@ -85,7 +85,7 @@ Tapez Escape pour revenir au format initial.
   </figure>
 
 - <figure class="gallery-item">
-     <img src="images/dsc01951.jpg" alt="Des serviettes en forme de cygne" title="Des serviettes en forme de cygne">
+     <img src="images/DSC01951.JPG" alt="Des serviettes en forme de cygne" title="Des serviettes en forme de cygne">
      <figcaption>Des serviettes en forme de cygne</figcaption>
   </figure>
 

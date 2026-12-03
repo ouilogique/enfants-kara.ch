@@ -41,6 +41,12 @@
     color: var(--accent);
   }
 
+  a[rel~="nofollow"] {
+    cursor: not-allowed;
+    text-decoration-line: line-through;
+    color: grey;
+  }
+
   /* Personnalisation manuelle du look dans le Markdown. */
   .content .text-align-center {
     text-align: center;
