@@ -27,6 +27,8 @@ markup:
         block: true
         title: true
 params:
+  brokenLinks:
+    - https://www.statistiques-mondiales.com/suisse.htm
   fingerprintCSS: false
   cacheBust: true
   author: Nicolas Jeanmonod

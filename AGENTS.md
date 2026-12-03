@@ -69,6 +69,7 @@ scripts/
 -   `linkTitle` à utiliser quand le libellé de nav diffère du titre de page.
 -   Interpréter `linkTitle` avec `safeHTML` dans les listings et la nav.
 -   `goldmark.renderer.unsafe: true` activé — HTML brut autorisé dans le Markdown.
+-   Ajouter les URL périmées à `params.brokenLinks` dans `config/_default/hugo.yaml`. Les liens Markdown qui correspondent exactement à une URL de la liste sont barrés et portent `rel="nofollow"` après le build.
 
 ### Navigation
 
