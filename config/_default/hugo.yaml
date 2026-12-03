@@ -29,6 +29,7 @@ markup:
 params:
   brokenLinks:
     - https://www.statistiques-mondiales.com/suisse.htm
+    - https://aleph.ch/Balmer
   fingerprintCSS: false
   cacheBust: true
   author: Nicolas Jeanmonod

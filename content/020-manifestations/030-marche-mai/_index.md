@@ -14,7 +14,7 @@ Chaque année, la commune du Mont-sur-Lausanne organise une fête villageoise o�
 ## Fête 2026 {.emoji-sphere}
 
 <figure class="gallery-item">
-    <img src="images/Fetemai.jpg" alt="Affiche de la fête de mai" title="Affiche de la fête de mai">
+    <img src="images/fetemai.jpg" alt="Affiche de la fête de mai" title="Affiche de la fête de mai">
     <figcaption>Affiche de la fête de mai</figcaption>
   </figure>
 
