@@ -15,7 +15,7 @@ description: "Remerciements aux photographes et à toutes les personnes qui sout
 - [Claude](https://claude.ai) (Anthropic) — assistant IA
 - [ChatGPT](https://chatgpt.com) (OpenAI) — assistant IA
 - [DuckAI](https://duck.ai) (DuckDuckGo) — assistant IA
-- [Claude Balmer](https://aleph.ch/Balmer) — maintenance du second site Enfants-Kara
+- [Claude Balmer](https://aleph.ch) — maintenance du second site Enfants-Kara
 
 ## Photos
 
