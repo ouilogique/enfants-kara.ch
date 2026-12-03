@@ -421,8 +421,8 @@ A l'occasion de leur séjour au Togo, Rose Balmer, présidente et son mari Claud
 </video>
 
 - <figure class="gallery-item">
-    <img src="images/6366336.jpg" alt="Réception de la présidente d'EKS par le préfet de Sotouboua" title="Réception de la présidente d'EKS par le préfet de Sotouboua">
-      <figcaption>Réception de la présidente d'EKS par le préfet de Sotouboua</figcaption>
+    <img src="images/6366336.jpg" alt="Réception de la présidente d'EKS par le chef canton de Tchébébé" title="Réception de la présidente d'EKS par le chef canton de Tchébébé">
+      <figcaption>Réception de la présidente d'EKS par le chef canton de Tchébébé</figcaption>
     </figure>
 
 - <figure class="gallery-item">
