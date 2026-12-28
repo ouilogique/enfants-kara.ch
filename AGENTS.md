@@ -80,6 +80,8 @@ scripts/
   le clic pour poser le flag des transitions fluides.
 -   Sur la page d’accueil : lien `<a data-page-nav="next" hidden>` dans `index.html`
   pour la navigation clavier (ArrowRight).
+-   La touche `§` ramène à la page d’accueil ; `Échap` ferme la visionneuse et
+  `Maj` + `Échap` ouvre la dernière page quand ce raccourci est disponible.
 -   Les fichiers dans `content/` avec `build.render: never` doivent aussi avoir
   `build.list: never` pour ne pas polluer la liste des pages.
 

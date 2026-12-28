@@ -31,7 +31,7 @@ La base de l'alimentation est variée, avec une forte tradition de produits lait
 
 La capitale administrative est Berne, bien que Zurich et Genève soient les centres économiques et diplomatiques les plus influents. Genève, en bord de lac, accueille le siège européen des Nations Unies et de nombreuses organisations internationales, faisant de la ville un carrefour mondial de la diplomatie.
 
-Plus de statistiques : [Statistiques mondiales, fiche Suisse](https://www.statistiques-mondiales.com/suisse.htm)
+Plus de statistiques : [Statistiques sur la Suisse (archive du 26 décembre 2015)](https://web.archive.org/web/20151226154337/http://www.statistiques-mondiales.com/suisse.htm)
 
 Site officiel : [Confédération Suisse](https://www.admin.ch)
 

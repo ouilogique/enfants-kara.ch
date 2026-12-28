@@ -1,4 +1,13 @@
-
+const shortcutKeys = {
+    openLightbox: ["Enter", " "],
+    closeLightbox: ["Escape"],
+    previousImage: ["ArrowLeft"],
+    nextImage: ["ArrowRight"],
+    lastPage: ["Escape"],
+    home: ["§"],
+    previousPage: ["ArrowLeft"],
+    nextPage: ["ArrowRight"],
+};
 
 function isImageHref(href) {
     return /\.(avif|gif|jpe?g|png|svg|webp)(?:[?#].*)?$/i.test(href || "");
@@ -182,7 +191,7 @@ function setupLightbox() {
 
         img.addEventListener("click", () => openLightbox(img));
         img.addEventListener("keydown", (event) => {
-            if (event.key === "Enter" || event.key === " ") {
+            if (shortcutKeys.openLightbox.includes(event.key)) {
                 event.preventDefault();
                 openLightbox(img);
             }
@@ -250,13 +259,13 @@ setupPageNavigation();
 
 document.addEventListener("keydown", (event) => {
     if (lightboxState.isOpen) {
-        if (event.key === "Escape") {
+        if (shortcutKeys.closeLightbox.includes(event.key)) {
             event.preventDefault();
             closeLightbox();
-        } else if (event.key === "ArrowLeft") {
+        } else if (shortcutKeys.previousImage.includes(event.key)) {
             event.preventDefault();
             stepLightbox(-1);
-        } else if (event.key === "ArrowRight") {
+        } else if (shortcutKeys.nextImage.includes(event.key)) {
             event.preventDefault();
             stepLightbox(1);
         }
@@ -268,14 +277,14 @@ document.addEventListener("keydown", (event) => {
     const tag = (event.target.tagName || "").toLowerCase();
     if (tag === "input" || tag === "textarea" || event.target.isContentEditable) return;
 
-    if (event.key === "Escape" && event.shiftKey) {
+    if (shortcutKeys.lastPage.includes(event.key) && event.shiftKey) {
         const lastHref = document.querySelector('[data-page-nav="last"]')?.href;
         if (!lastHref) return;
         event.preventDefault();
         isNavigating = true;
         sessionStorage.setItem('ek-nav', '1');
         window.location.href = lastHref;
-    } else if (event.key === "Escape") {
+    } else if (shortcutKeys.home.includes(event.key)) {
         event.preventDefault();
         if (isHomePage()) {
             smoothScrollToTop();
@@ -285,14 +294,14 @@ document.addEventListener("keydown", (event) => {
         isNavigating = true;
         sessionStorage.setItem('ek-nav', '1');
         window.location.href = getHomeHref();
-    } else if (event.key === "ArrowLeft") {
+    } else if (shortcutKeys.previousPage.includes(event.key)) {
         const prevHref = document.querySelector('[data-page-nav="prev"]')?.href;
         if (!prevHref) return;
         event.preventDefault();
         isNavigating = true;
         sessionStorage.setItem('ek-nav', '1');
         window.location.href = prevHref;
-    } else if (event.key === "ArrowRight") {
+    } else if (shortcutKeys.nextPage.includes(event.key)) {
         const nextHref = document.querySelector('[data-page-nav="next"]')?.href;
         if (!nextHref) return;
         event.preventDefault();
