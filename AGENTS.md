@@ -161,7 +161,7 @@ L’ordre des couches est déclaré en tête de `css/style.css` :
 
 -   **Contrainte durable : la version de Hugo du projet doit correspondre à la
   version de Hugo installée sur le système.**
--   Vérif d’abord avec `hugo version` (doit afficher `extended`), puis aligner :
+-   Vérifier d’abord la version avec `hugo version`, puis aligner :
     -   `HUGO_VERSION` dans `.github/workflows/deploy.yml`
     -   toute mention de version dans `AGENTS.md` (section « Installation locale Windows »)
 -   Ne pas épingler Hugo à une ancienne version pour « préserver le build » :
@@ -197,8 +197,8 @@ L’ordre des couches est déclaré en tête de `css/style.css` :
 
 ### Installation locale Windows (mars 2026)
 
--   Hugo : installer `Hugo.Hugo.Extended` via `winget`, vérifier avec `hugo version`
-  et exiger `extended` + la version du projet (`v0.170.1`).
+-   Hugo : installer `Hugo.Hugo.Extended` via `winget` et vérifier avec `hugo version`
+  que la version correspond à celle du projet (`v0.173.2`).
 -   Si le lien `C:\Users\Nico\AppData\Local\Microsoft\WinGet\Links\hugo.exe` est cassé,
   utiliser l’exécutable réel sous
   `C:\Users\Nico\AppData\Local\Microsoft\WinGet\Packages\Hugo.Hugo.Extended_Microsoft.Winget.Source_8wekyb3d8bbwe\hugo.exe`.
